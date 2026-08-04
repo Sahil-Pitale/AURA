@@ -43,7 +43,7 @@ https://Sahil-Pitale.github.io/AURA/
 Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/AURA.git
+git clone https://github.com/Sahil-Pitale/AURA.git
 ```
 
 Open
